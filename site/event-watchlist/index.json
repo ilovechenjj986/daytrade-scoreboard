@@ -1,6 +1,14 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-02",
+      "headlineTitle": "盤前 LINE 轉貼版 12/2",
+      "slot": 29,
+      "capturedAt": "2026-12-02T00:54:56.658Z",
+      "count": 3,
+      "file": "data/slot-29.json"
+    },
+    {
       "date": "2026-12-01",
       "headlineTitle": "盤前 LINE 轉貼版 12/1",
       "slot": 28,

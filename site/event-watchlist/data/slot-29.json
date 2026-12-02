@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "headlineTitle": "盤前 LINE 轉貼版 12/2",
+  "capturedAt": "2026-12-02T00:54:56.658Z",
+  "sources": {
+    "line": "https://chengwaye.com/",
+    "events": "https://chengwaye.com/realtime-events"
+  },
+  "eventCounts": {
+    "進處置": 3,
+    "法說": 0,
+    "除權息": 0
+  },
+  "stocks": [
+    {
+      "code": "1560",
+      "name": "中砂",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6902",
+      "name": "GOGOLOOK",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "9103",
+      "name": "美德醫療-DR",
+      "events": [
+        "進處置"
+      ]
+    }
+  ]
+}
