@@ -1,20 +1,41 @@
 {
-  "date": "2026-11-03",
-  "headlineTitle": "盤前 LINE 轉貼版 11/3",
-  "capturedAt": "2026-11-02T20:30:16.491Z",
+  "date": "2026-12-03",
+  "headlineTitle": "盤前 LINE 轉貼版 12/3",
+  "capturedAt": "2026-12-02T19:26:30.540Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 1,
+    "進處置": 4,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "7704",
-      "name": "明遠精密",
+      "code": "2313",
+      "name": "華通",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "2314",
+      "name": "台揚",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "2485",
+      "name": "兆赫",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6908",
+      "name": "宏碁遊戲-創",
       "events": [
         "進處置"
       ]
