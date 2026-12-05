@@ -1,6 +1,29 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-04",
+      "slot": 1,
+      "capturedAt": "2026-12-05T02:06:18.881Z",
+      "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
+      "file": "data/slot-01.json",
+      "contentHash": "42b6e23ab2446643eb766d31760215465b1041c85f10c24601dfa9f6c65a7714",
+      "changeThreshold": 1,
+      "complete": false,
+      "availableViewIds": [
+        "us-day"
+      ],
+      "pendingViewIds": [
+        "tw-day",
+        "tw-week",
+        "tw-month"
+      ],
+      "starredIndustryCount": 3,
+      "dailyStarredIndustryCount": 84,
+      "counts": {
+        "us-day": 82
+      }
+    },
+    {
       "date": "2026-12-03",
       "slot": 0,
       "capturedAt": "2026-12-04T08:18:23.591Z",
@@ -589,31 +612,6 @@
       "pendingViewIds": [],
       "starredIndustryCount": 2,
       "dailyStarredIndustryCount": 3,
-      "counts": {
-        "tw-day": 94,
-        "tw-week": 94,
-        "tw-month": 94,
-        "us-day": 78
-      }
-    },
-    {
-      "date": "2026-11-04",
-      "slot": 1,
-      "capturedAt": "2026-11-04T12:37:00.955Z",
-      "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
-      "file": "data/slot-01.json",
-      "contentHash": "feed903155d6f6901e7dad2ca035c5e70e4f02bd79aa39cd80e44b054af6502a",
-      "changeThreshold": 1,
-      "complete": true,
-      "availableViewIds": [
-        "tw-day",
-        "tw-week",
-        "tw-month",
-        "us-day"
-      ],
-      "pendingViewIds": [],
-      "starredIndustryCount": 38,
-      "dailyStarredIndustryCount": 5,
       "counts": {
         "tw-day": 94,
         "tw-week": 94,
