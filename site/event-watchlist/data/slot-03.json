@@ -1,27 +1,41 @@
 {
-  "date": "2026-11-06",
-  "headlineTitle": "盤前 LINE 轉貼版 11/6",
-  "capturedAt": "2026-11-05T18:16:52.905Z",
+  "date": "2026-12-06",
+  "headlineTitle": "盤前 LINE 轉貼版 12/7",
+  "capturedAt": "2026-12-05T18:57:18.039Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 2,
+    "進處置": 4,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "2360",
-      "name": "致茂",
+      "code": "3105",
+      "name": "穩懋",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "3532",
-      "name": "台勝科",
+      "code": "4576",
+      "name": "大銀微系統",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6272",
+      "name": "驊陞",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "8466",
+      "name": "美吉吉-KY",
       "events": [
         "進處置"
       ]
