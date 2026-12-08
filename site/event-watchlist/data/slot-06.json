@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "headlineTitle": "盤前 LINE 轉貼版 12/9",
+  "capturedAt": "2026-12-08T17:32:14.791Z",
+  "sources": {
+    "line": "https://chengwaye.com/",
+    "events": "https://chengwaye.com/realtime-events"
+  },
+  "eventCounts": {
+    "進處置": 4,
+    "法說": 0,
+    "除權息": 0
+  },
+  "stocks": [
+    {
+      "code": "5490",
+      "name": "同亨",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6590",
+      "name": "普鴻",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6865",
+      "name": "偉康科技",
+      "events": [
+        "進處置"
+      ]
+    }
+  ]
+}
