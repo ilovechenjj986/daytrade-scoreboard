@@ -1,6 +1,14 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-10",
+      "headlineTitle": "盤前 LINE 轉貼版 12/10",
+      "slot": 7,
+      "capturedAt": "2026-12-09T19:50:47.787Z",
+      "count": 1,
+      "file": "data/slot-07.json"
+    },
+    {
       "date": "2026-12-09",
       "headlineTitle": "盤前 LINE 轉貼版 12/9",
       "slot": 6,
@@ -183,14 +191,6 @@
       "capturedAt": "2026-11-10T18:14:56.451Z",
       "count": 5,
       "file": "data/slot-08.json"
-    },
-    {
-      "date": "2026-11-10",
-      "headlineTitle": "盤前 LINE 轉貼版 11/10",
-      "slot": 7,
-      "capturedAt": "2026-11-09T21:03:41.722Z",
-      "count": 5,
-      "file": "data/slot-07.json"
     },
     {
       "date": "2026-11-07",
