@@ -1,1255 +1,935 @@
 {
-  "date": "2026-09-11",
-  "latestDate": "9/11",
-  "rankDate": "9/10",
+  "date": "2026-12-10",
+  "latestDate": "12/10",
+  "rankDate": "12/09",
   "recentDays": 14,
-  "latestTotal": 17,
+  "latestTotal": 56,
   "latestGroups": [
     {
+      "name": "生技醫療",
+      "count": 5
+    },
+    {
       "name": "軟體",
-      "count": 2
+      "count": 5
     },
     {
       "name": "機械",
-      "count": 2
-    },
-    {
-      "name": "半導體設備",
-      "count": 1
-    },
-    {
-      "name": "光學鏡頭",
-      "count": 1
-    },
-    {
-      "name": "封測",
-      "count": 1
-    },
-    {
-      "name": "面板光電",
-      "count": 1
-    },
-    {
-      "name": "被動元件",
-      "count": 1
+      "count": 5
     },
     {
       "name": "資安",
-      "count": 1
+      "count": 3
     },
     {
-      "name": "電子通路",
-      "count": 1
-    },
-    {
-      "name": "電源模組",
-      "count": 1
+      "name": "電腦週邊",
+      "count": 3
     },
     {
       "name": "精密零組件",
-      "count": 1
+      "count": 3
     },
     {
-      "name": "網通",
-      "count": 1
+      "name": "金融證券",
+      "count": 2
+    },
+    {
+      "name": "消費內需",
+      "count": 2
+    },
+    {
+      "name": "機器人",
+      "count": 2
+    },
+    {
+      "name": "營建資產",
+      "count": 2
+    },
+    {
+      "name": "IC設計",
+      "count": 2
+    },
+    {
+      "name": "PCB設備",
+      "count": 2
     }
   ],
   "focus": [
     {
-      "name": "環保水處理",
-      "today": 1,
+      "name": "消費內需",
+      "today": 2,
       "rankReturn": 10,
-      "recentCount": 4,
-      "activeDays": 4,
-      "avgReturn": 2.5366666666666666,
+      "recentCount": 11,
+      "activeDays": 5,
+      "avgReturn": 2.4755555555555557,
       "cells": [
         {
-          "date": "8/25",
-          "count": 0,
-          "return": null
+          "date": "11/23",
+          "count": 2,
+          "return": 4.68
         },
         {
-          "date": "8/26",
-          "count": 0,
-          "return": null
+          "date": "11/24",
+          "count": 5,
+          "return": 1.24
         },
         {
-          "date": "8/27",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
+          "date": "11/25",
           "count": 1,
-          "return": -3.29
+          "return": -3.28
         },
         {
-          "date": "9/07",
+          "date": "11/26",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/08",
-          "count": 1,
-          "return": 0.9
-        },
-        {
-          "date": "9/09",
+          "date": "11/27",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/10",
+          "date": "11/30",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/01",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/04",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/09",
           "count": 1,
           "return": 10
         },
         {
-          "date": "9/11",
-          "count": 1,
+          "date": "12/10",
+          "count": 2,
           "return": null
         }
       ]
     },
     {
       "name": "IC設計",
-      "today": 1,
-      "rankReturn": 9.89,
-      "recentCount": 27,
-      "activeDays": 11,
-      "avgReturn": 1.6292307692307693,
+      "today": 2,
+      "rankReturn": 9.96,
+      "recentCount": 77,
+      "activeDays": 12,
+      "avgReturn": -2.498,
       "cells": [
         {
-          "date": "8/25",
-          "count": 2,
-          "return": 5.94
-        },
-        {
-          "date": "8/26",
-          "count": 4,
-          "return": 3.75
-        },
-        {
-          "date": "8/27",
-          "count": 3,
-          "return": -0.59
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 6,
-          "return": 1.01
-        },
-        {
-          "date": "9/02",
-          "count": 2,
-          "return": -4.7
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 1,
-          "return": -3.66
-        },
-        {
-          "date": "9/07",
-          "count": 3,
-          "return": -2.8
-        },
-        {
-          "date": "9/08",
-          "count": 2,
-          "return": 4.21
-        },
-        {
-          "date": "9/09",
-          "count": 2,
-          "return": 7.17
-        },
-        {
-          "date": "9/10",
-          "count": 1,
+          "date": "11/23",
+          "count": 8,
           "return": 9.89
         },
         {
-          "date": "9/11",
-          "count": 1,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "半導體材料",
-      "today": 0,
-      "rankReturn": 4.6,
-      "recentCount": 13,
-      "activeDays": 7,
-      "avgReturn": 2.8692307692307697,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 1,
-          "return": 2.03
+          "date": "11/24",
+          "count": 45,
+          "return": -7.66
         },
         {
-          "date": "8/26",
-          "count": 4,
-          "return": 3.85
-        },
-        {
-          "date": "8/27",
-          "count": 2,
-          "return": -2.41
-        },
-        {
-          "date": "8/28",
+          "date": "11/25",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/31",
-          "count": 1,
-          "return": 9.85
-        },
-        {
-          "date": "9/01",
+          "date": "11/26",
           "count": 3,
-          "return": 0.08
+          "return": -2.72
         },
         {
-          "date": "9/02",
+          "date": "11/27",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/03",
-          "count": 0,
-          "return": null
+          "date": "11/30",
+          "count": 7,
+          "return": 6.79
         },
         {
-          "date": "9/04",
-          "count": 0,
-          "return": null
+          "date": "12/01",
+          "count": 3,
+          "return": 3.18
         },
         {
-          "date": "9/07",
-          "count": 0,
-          "return": null
+          "date": "12/02",
+          "count": 2,
+          "return": 4.45
         },
         {
-          "date": "9/08",
-          "count": 0,
-          "return": null
+          "date": "12/03",
+          "count": 2,
+          "return": 1.85
         },
         {
-          "date": "9/09",
+          "date": "12/04",
           "count": 1,
-          "return": 10
+          "return": 9.83
         },
         {
-          "date": "9/10",
+          "date": "12/07",
           "count": 1,
-          "return": 4.6
+          "return": 3.51
         },
         {
-          "date": "9/11",
-          "count": 0,
+          "date": "12/08",
+          "count": 2,
+          "return": -3.29
+        },
+        {
+          "date": "12/09",
+          "count": 1,
+          "return": 9.96
+        },
+        {
+          "date": "12/10",
+          "count": 2,
           "return": null
         }
       ]
     },
     {
-      "name": "被動元件",
+      "name": "光學鏡頭",
       "today": 1,
-      "rankReturn": 4,
-      "recentCount": 17,
-      "activeDays": 9,
-      "avgReturn": 1.335,
+      "rankReturn": 9.96,
+      "recentCount": 22,
+      "activeDays": 7,
+      "avgReturn": -1.9619047619047616,
       "cells": [
         {
-          "date": "8/25",
-          "count": 1,
-          "return": -3.28
+          "date": "11/23",
+          "count": 0,
+          "return": null
         },
         {
-          "date": "8/26",
-          "count": 1,
-          "return": -2.26
+          "date": "11/24",
+          "count": 11,
+          "return": -6.57
         },
         {
-          "date": "8/27",
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
           "count": 2,
-          "return": 5.81
+          "return": 2.77
         },
         {
-          "date": "8/28",
-          "count": 2,
-          "return": -1.49
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 1,
-          "return": -6.35
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 5,
-          "return": 5.63
-        },
-        {
-          "date": "9/07",
-          "count": 2,
-          "return": -5.77
-        },
-        {
-          "date": "9/08",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/09",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/10",
+          "date": "11/27",
           "count": 2,
           "return": 4
         },
         {
-          "date": "9/11",
+          "date": "11/30",
+          "count": 3,
+          "return": 7.29
+        },
+        {
+          "date": "12/01",
+          "count": 2,
+          "return": -7.15
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/04",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/09",
+          "count": 1,
+          "return": 9.96
+        },
+        {
+          "date": "12/10",
           "count": 1,
           "return": null
         }
       ]
     },
     {
-      "name": "電腦週邊",
-      "today": 0,
-      "rankReturn": 3.71,
-      "recentCount": 10,
-      "activeDays": 8,
-      "avgReturn": 2.346,
+      "name": "資安",
+      "today": 3,
+      "rankReturn": 9.68,
+      "recentCount": 23,
+      "activeDays": 10,
+      "avgReturn": 2.7154999999999996,
       "cells": [
         {
-          "date": "8/25",
+          "date": "11/23",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/26",
-          "count": 1,
-          "return": -5
+          "date": "11/24",
+          "count": 4,
+          "return": -0.9
         },
         {
-          "date": "8/27",
-          "count": 1,
-          "return": 0
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 1,
-          "return": 9.95
-        },
-        {
-          "date": "9/04",
-          "count": 1,
-          "return": 4.73
-        },
-        {
-          "date": "9/07",
-          "count": 1,
-          "return": 4.27
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": -3.81
-        },
-        {
-          "date": "9/09",
+          "date": "11/25",
           "count": 2,
-          "return": 2.95
+          "return": -1.8
         },
         {
-          "date": "9/10",
-          "count": 2,
-          "return": 3.71
-        },
-        {
-          "date": "9/11",
+          "date": "11/26",
           "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/27",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/30",
+          "count": 1,
+          "return": 9.76
+        },
+        {
+          "date": "12/01",
+          "count": 2,
+          "return": -0.49
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 3,
+          "return": 9.91
+        },
+        {
+          "date": "12/04",
+          "count": 4,
+          "return": 0.89
+        },
+        {
+          "date": "12/07",
+          "count": 1,
+          "return": 10
+        },
+        {
+          "date": "12/08",
+          "count": 1,
+          "return": -9.92
+        },
+        {
+          "date": "12/09",
+          "count": 2,
+          "return": 9.68
+        },
+        {
+          "date": "12/10",
+          "count": 3,
           "return": null
         }
       ]
     },
     {
-      "name": "板卡",
-      "today": 0,
-      "rankReturn": 2.25,
-      "recentCount": 4,
-      "activeDays": 4,
-      "avgReturn": 3.02,
+      "name": "機械",
+      "today": 5,
+      "rankReturn": 9.63,
+      "recentCount": 66,
+      "activeDays": 11,
+      "avgReturn": 0.8811475409836069,
       "cells": [
         {
-          "date": "8/25",
+          "date": "11/23",
+          "count": 3,
+          "return": 5.17
+        },
+        {
+          "date": "11/24",
+          "count": 19,
+          "return": -6.84
+        },
+        {
+          "date": "11/25",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/26",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/27",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/28",
+          "date": "11/26",
           "count": 1,
-          "return": 8.32
+          "return": -5.68
         },
         {
-          "date": "8/31",
+          "date": "11/27",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/01",
-          "count": 0,
-          "return": null
+          "date": "11/30",
+          "count": 16,
+          "return": 7.4
         },
         {
-          "date": "9/02",
+          "date": "12/01",
+          "count": 10,
+          "return": 3.49
+        },
+        {
+          "date": "12/02",
+          "count": 7,
+          "return": 4.42
+        },
+        {
+          "date": "12/03",
+          "count": 2,
+          "return": -4.97
+        },
+        {
+          "date": "12/04",
           "count": 1,
-          "return": -8.38
+          "return": -4.72
         },
         {
-          "date": "9/03",
+          "date": "12/07",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/04",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/07",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/08",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/09",
+          "date": "12/08",
           "count": 1,
-          "return": 9.89
+          "return": -5.33
         },
         {
-          "date": "9/10",
+          "date": "12/09",
           "count": 1,
-          "return": 2.25
+          "return": 9.63
         },
         {
-          "date": "9/11",
+          "date": "12/10",
+          "count": 5,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "軟體",
+      "today": 5,
+      "rankReturn": 9.1,
+      "recentCount": 82,
+      "activeDays": 13,
+      "avgReturn": 2.648311688311688,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 3,
+          "return": 3.46
+        },
+        {
+          "date": "11/24",
+          "count": 10,
+          "return": -1.54
+        },
+        {
+          "date": "11/25",
+          "count": 2,
+          "return": -0.38
+        },
+        {
+          "date": "11/26",
           "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/27",
+          "count": 3,
+          "return": 9.82
+        },
+        {
+          "date": "11/30",
+          "count": 8,
+          "return": 7.08
+        },
+        {
+          "date": "12/01",
+          "count": 11,
+          "return": 2.21
+        },
+        {
+          "date": "12/02",
+          "count": 4,
+          "return": 2.04
+        },
+        {
+          "date": "12/03",
+          "count": 13,
+          "return": 5.78
+        },
+        {
+          "date": "12/04",
+          "count": 14,
+          "return": -2.75
+        },
+        {
+          "date": "12/07",
+          "count": 4,
+          "return": 2.33
+        },
+        {
+          "date": "12/08",
+          "count": 3,
+          "return": 8.99
+        },
+        {
+          "date": "12/09",
+          "count": 2,
+          "return": 9.1
+        },
+        {
+          "date": "12/10",
+          "count": 5,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "連接器",
+      "today": 1,
+      "rankReturn": 6.38,
+      "recentCount": 45,
+      "activeDays": 11,
+      "avgReturn": -0.22431818181818183,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 4,
+          "return": 8.73
+        },
+        {
+          "date": "11/24",
+          "count": 17,
+          "return": -6.9
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 8,
+          "return": 0.8
+        },
+        {
+          "date": "11/27",
+          "count": 1,
+          "return": -0.47
+        },
+        {
+          "date": "11/30",
+          "count": 2,
+          "return": 6.21
+        },
+        {
+          "date": "12/01",
+          "count": 2,
+          "return": 9.7
+        },
+        {
+          "date": "12/02",
+          "count": 3,
+          "return": 6.08
+        },
+        {
+          "date": "12/03",
+          "count": 4,
+          "return": -0.64
+        },
+        {
+          "date": "12/04",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 2,
+          "return": 6.35
+        },
+        {
+          "date": "12/09",
+          "count": 1,
+          "return": 6.38
+        },
+        {
+          "date": "12/10",
+          "count": 1,
           "return": null
         }
       ]
     },
     {
       "name": "生技醫療",
-      "today": 0,
-      "rankReturn": 0.31,
-      "recentCount": 30,
+      "today": 5,
+      "rankReturn": 4.77,
+      "recentCount": 41,
       "activeDays": 12,
-      "avgReturn": 4.738333333333332,
+      "avgReturn": 0.8158333333333333,
       "cells": [
         {
-          "date": "8/25",
-          "count": 2,
-          "return": 9.87
+          "date": "11/23",
+          "count": 1,
+          "return": 0.36
         },
         {
-          "date": "8/26",
+          "date": "11/24",
+          "count": 8,
+          "return": -5.95
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/27",
+          "count": 1,
+          "return": 0
+        },
+        {
+          "date": "11/30",
+          "count": 3,
+          "return": 2.46
+        },
+        {
+          "date": "12/01",
           "count": 5,
-          "return": 2.35
+          "return": 0.71
         },
         {
-          "date": "8/27",
+          "date": "12/02",
           "count": 2,
-          "return": 5.29
+          "return": 3.08
         },
         {
-          "date": "8/28",
-          "count": 4,
-          "return": 5.67
-        },
-        {
-          "date": "8/31",
+          "date": "12/03",
           "count": 2,
-          "return": -3.1
+          "return": 4.83
         },
         {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
+          "date": "12/04",
           "count": 3,
-          "return": 1.44
+          "return": 3.6
         },
         {
-          "date": "9/03",
-          "count": 1,
-          "return": 9.76
-        },
-        {
-          "date": "9/04",
-          "count": 2,
-          "return": 7.54
-        },
-        {
-          "date": "9/07",
-          "count": 2,
-          "return": 4.72
-        },
-        {
-          "date": "9/08",
+          "date": "12/07",
           "count": 3,
-          "return": 8.56
+          "return": 2.89
         },
         {
-          "date": "9/09",
-          "count": 2,
-          "return": 9.35
+          "date": "12/08",
+          "count": 3,
+          "return": 2.18
         },
         {
-          "date": "9/10",
-          "count": 2,
-          "return": 0.31
+          "date": "12/09",
+          "count": 5,
+          "return": 4.77
         },
         {
-          "date": "9/11",
-          "count": 0,
+          "date": "12/10",
+          "count": 5,
           "return": null
         }
       ]
     },
     {
-      "name": "矽晶圓",
+      "name": "商用展示設備",
       "today": 0,
-      "rankReturn": -0.45,
-      "recentCount": 3,
-      "activeDays": 3,
-      "avgReturn": -2.3400000000000003,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 1,
-          "return": -1.83
-        },
-        {
-          "date": "8/26",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/27",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 1,
-          "return": -4.74
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/07",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/08",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/09",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/10",
-          "count": 1,
-          "return": -0.45
-        },
-        {
-          "date": "9/11",
-          "count": 0,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "汽車",
-      "today": 0,
-      "rankReturn": -1.92,
-      "recentCount": 8,
-      "activeDays": 6,
-      "avgReturn": -0.37374999999999997,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/26",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/27",
-          "count": 1,
-          "return": 9.91
-        },
-        {
-          "date": "8/28",
-          "count": 1,
-          "return": 1.59
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 1,
-          "return": -7.14
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 1,
-          "return": -0.77
-        },
-        {
-          "date": "9/04",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/07",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/08",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/09",
-          "count": 2,
-          "return": -1.37
-        },
-        {
-          "date": "9/10",
-          "count": 2,
-          "return": -1.92
-        },
-        {
-          "date": "9/11",
-          "count": 0,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "量子電腦",
-      "today": 0,
-      "rankReturn": -2.47,
+      "rankReturn": 1.7,
       "recentCount": 4,
       "activeDays": 4,
-      "avgReturn": -2.27,
+      "avgReturn": 2.3075,
       "cells": [
         {
-          "date": "8/25",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/26",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/27",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
+          "date": "11/23",
           "count": 1,
-          "return": -2.7
+          "return": 9.89
         },
         {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
+          "date": "11/24",
           "count": 1,
-          "return": -0.8
+          "return": -8.15
         },
         {
-          "date": "9/04",
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/27",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/30",
           "count": 1,
-          "return": -3.11
+          "return": 5.79
         },
         {
-          "date": "9/07",
+          "date": "12/01",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/08",
+          "date": "12/02",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/09",
+          "date": "12/03",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/10",
+          "date": "12/04",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/09",
           "count": 1,
-          "return": -2.47
+          "return": 1.7
         },
         {
-          "date": "9/11",
+          "date": "12/10",
           "count": 0,
           "return": null
         }
       ]
     },
     {
-      "name": "半導體設備",
+      "name": "網通",
       "today": 1,
-      "rankReturn": -3.79,
-      "recentCount": 25,
-      "activeDays": 11,
-      "avgReturn": -0.39958333333333335,
+      "rankReturn": -0.82,
+      "recentCount": 47,
+      "activeDays": 14,
+      "avgReturn": 0.6819565217391306,
       "cells": [
         {
-          "date": "8/25",
-          "count": 1,
-          "return": 7.13
-        },
-        {
-          "date": "8/26",
+          "date": "11/23",
           "count": 3,
-          "return": -0.69
+          "return": 7.77
         },
         {
-          "date": "8/27",
-          "count": 5,
-          "return": -3.06
+          "date": "11/24",
+          "count": 13,
+          "return": -6.89
         },
         {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
+          "date": "11/25",
           "count": 1,
           "return": 2.45
         },
         {
-          "date": "9/01",
+          "date": "11/26",
           "count": 7,
-          "return": 3.21
+          "return": 2.8
         },
         {
-          "date": "9/02",
+          "date": "11/27",
           "count": 3,
-          "return": -5.12
+          "return": 8.13
         },
         {
-          "date": "9/03",
-          "count": 0,
-          "return": null
+          "date": "11/30",
+          "count": 4,
+          "return": 3.95
         },
         {
-          "date": "9/04",
+          "date": "12/01",
+          "count": 4,
+          "return": 3.66
+        },
+        {
+          "date": "12/02",
           "count": 1,
-          "return": -1.24
+          "return": 3.27
         },
         {
-          "date": "9/07",
+          "date": "12/03",
+          "count": 2,
+          "return": 9.93
+        },
+        {
+          "date": "12/04",
+          "count": 3,
+          "return": -2.63
+        },
+        {
+          "date": "12/07",
           "count": 1,
-          "return": 1.57
+          "return": 5.61
         },
         {
-          "date": "9/08",
-          "count": 1,
-          "return": -5.45
+          "date": "12/08",
+          "count": 2,
+          "return": 0.77
         },
         {
-          "date": "9/09",
-          "count": 0,
-          "return": null
+          "date": "12/09",
+          "count": 2,
+          "return": -0.82
         },
         {
-          "date": "9/10",
-          "count": 1,
-          "return": -3.79
-        },
-        {
-          "date": "9/11",
+          "date": "12/10",
           "count": 1,
           "return": null
         }
       ]
     },
     {
-      "name": "面板光電",
-      "today": 1,
-      "rankReturn": -3.9,
-      "recentCount": 31,
-      "activeDays": 12,
-      "avgReturn": 2.9320000000000004,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 3,
-          "return": 7.4
-        },
-        {
-          "date": "8/26",
-          "count": 7,
-          "return": 1.86
-        },
-        {
-          "date": "8/27",
-          "count": 2,
-          "return": 9.87
-        },
-        {
-          "date": "8/28",
-          "count": 5,
-          "return": -1.96
-        },
-        {
-          "date": "8/31",
-          "count": 2,
-          "return": 9.96
-        },
-        {
-          "date": "9/01",
-          "count": 3,
-          "return": 2.81
-        },
-        {
-          "date": "9/02",
-          "count": 2,
-          "return": 9.54
-        },
-        {
-          "date": "9/03",
-          "count": 1,
-          "return": -0.68
-        },
-        {
-          "date": "9/04",
-          "count": 2,
-          "return": 2.11
-        },
-        {
-          "date": "9/07",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": -0.37
-        },
-        {
-          "date": "9/09",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/10",
-          "count": 2,
-          "return": -3.9
-        },
-        {
-          "date": "9/11",
-          "count": 1,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "工業電腦",
+      "name": "電子支付",
       "today": 0,
-      "rankReturn": -4.02,
-      "recentCount": 4,
-      "activeDays": 4,
-      "avgReturn": -1.2874999999999996,
+      "rankReturn": -1.08,
+      "recentCount": 6,
+      "activeDays": 5,
+      "avgReturn": 1.026666666666667,
       "cells": [
         {
-          "date": "8/25",
+          "date": "11/23",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/26",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/27",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 1,
-          "return": -4.59
-        },
-        {
-          "date": "9/07",
-          "count": 1,
-          "return": 9.96
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": -6.5
-        },
-        {
-          "date": "9/09",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/10",
-          "count": 1,
-          "return": -4.02
-        },
-        {
-          "date": "9/11",
-          "count": 0,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "塑化化工",
-      "today": 0,
-      "rankReturn": -4.44,
-      "recentCount": 14,
-      "activeDays": 8,
-      "avgReturn": 0.6671428571428571,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/26",
-          "count": 3,
-          "return": 3.98
-        },
-        {
-          "date": "8/27",
+          "date": "11/24",
           "count": 2,
-          "return": -2.06
+          "return": -4.55
         },
         {
-          "date": "8/28",
+          "date": "11/25",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/31",
-          "count": 3,
-          "return": 2.04
+          "date": "11/26",
+          "count": 0,
+          "return": null
         },
         {
-          "date": "9/01",
+          "date": "11/27",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/30",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/01",
           "count": 1,
-          "return": -6.47
+          "return": -1.37
         },
         {
-          "date": "9/02",
+          "date": "12/02",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/03",
+          "date": "12/03",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/04",
+          "date": "12/04",
           "count": 1,
-          "return": 9.97
+          "return": 7.83
         },
         {
-          "date": "9/07",
-          "count": 2,
-          "return": 0
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": -3.66
-        },
-        {
-          "date": "9/09",
+          "date": "12/07",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/10",
+          "date": "12/08",
           "count": 1,
-          "return": -4.44
+          "return": 9.88
         },
         {
-          "date": "9/11",
-          "count": 0,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "光碟片",
-      "today": 0,
-      "rankReturn": -6.29,
-      "recentCount": 8,
-      "activeDays": 7,
-      "avgReturn": 3.39375,
-      "cells": [
-        {
-          "date": "8/25",
+          "date": "12/09",
           "count": 1,
-          "return": 9.86
+          "return": -1.08
         },
         {
-          "date": "8/26",
-          "count": 1,
-          "return": 9.99
-        },
-        {
-          "date": "8/27",
-          "count": 1,
-          "return": -10
-        },
-        {
-          "date": "8/28",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/31",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/07",
-          "count": 1,
-          "return": 9.94
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": 9.95
-        },
-        {
-          "date": "9/09",
-          "count": 1,
-          "return": 9.99
-        },
-        {
-          "date": "9/10",
-          "count": 2,
-          "return": -6.29
-        },
-        {
-          "date": "9/11",
+          "date": "12/10",
           "count": 0,
           "return": null
         }
@@ -1258,244 +938,564 @@
     {
       "name": "PCB",
       "today": 1,
-      "rankReturn": null,
-      "recentCount": 26,
-      "activeDays": 11,
-      "avgReturn": 3.3032000000000004,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 2,
-          "return": 9.95
-        },
-        {
-          "date": "8/26",
-          "count": 5,
-          "return": 4.8
-        },
-        {
-          "date": "8/27",
-          "count": 6,
-          "return": 2.58
-        },
-        {
-          "date": "8/28",
-          "count": 3,
-          "return": 4.16
-        },
-        {
-          "date": "8/31",
-          "count": 1,
-          "return": 10
-        },
-        {
-          "date": "9/01",
-          "count": 2,
-          "return": -5.37
-        },
-        {
-          "date": "9/02",
-          "count": 1,
-          "return": -7.29
-        },
-        {
-          "date": "9/03",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/04",
-          "count": 1,
-          "return": 3.63
-        },
-        {
-          "date": "9/07",
-          "count": 2,
-          "return": 2.88
-        },
-        {
-          "date": "9/08",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/09",
-          "count": 2,
-          "return": 4.68
-        },
-        {
-          "date": "9/10",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/11",
-          "count": 1,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "光學鏡頭",
-      "today": 1,
-      "rankReturn": null,
-      "recentCount": 22,
-      "activeDays": 11,
-      "avgReturn": 2.703809523809523,
-      "cells": [
-        {
-          "date": "8/25",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "8/26",
-          "count": 4,
-          "return": 9.95
-        },
-        {
-          "date": "8/27",
-          "count": 5,
-          "return": 1.12
-        },
-        {
-          "date": "8/28",
-          "count": 1,
-          "return": 9.6
-        },
-        {
-          "date": "8/31",
-          "count": 1,
-          "return": 0
-        },
-        {
-          "date": "9/01",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/02",
-          "count": 2,
-          "return": -9.24
-        },
-        {
-          "date": "9/03",
-          "count": 1,
-          "return": 9.55
-        },
-        {
-          "date": "9/04",
-          "count": 3,
-          "return": 3.71
-        },
-        {
-          "date": "9/07",
-          "count": 2,
-          "return": 1.97
-        },
-        {
-          "date": "9/08",
-          "count": 1,
-          "return": -0.76
-        },
-        {
-          "date": "9/09",
-          "count": 1,
-          "return": -3.6
-        },
-        {
-          "date": "9/10",
-          "count": 0,
-          "return": null
-        },
-        {
-          "date": "9/11",
-          "count": 1,
-          "return": null
-        }
-      ]
-    },
-    {
-      "name": "機械",
-      "today": 2,
-      "rankReturn": null,
-      "recentCount": 16,
+      "rankReturn": -1.13,
+      "recentCount": 80,
       "activeDays": 10,
-      "avgReturn": 0.05500000000000022,
+      "avgReturn": -0.47569620253164563,
       "cells": [
         {
-          "date": "8/25",
+          "date": "11/23",
+          "count": 6,
+          "return": 9.93
+        },
+        {
+          "date": "11/24",
+          "count": 27,
+          "return": -6.62
+        },
+        {
+          "date": "11/25",
           "count": 0,
           "return": null
         },
         {
-          "date": "8/26",
-          "count": 2,
-          "return": 2.81
+          "date": "11/26",
+          "count": 11,
+          "return": -0.1
         },
         {
-          "date": "8/27",
-          "count": 1,
-          "return": -9.95
-        },
-        {
-          "date": "8/28",
-          "count": 1,
-          "return": -2.49
-        },
-        {
-          "date": "8/31",
-          "count": 2,
-          "return": 3.04
-        },
-        {
-          "date": "9/01",
+          "date": "11/27",
           "count": 3,
-          "return": -0.4
+          "return": 6.66
         },
         {
-          "date": "9/02",
+          "date": "11/30",
+          "count": 13,
+          "return": 6.32
+        },
+        {
+          "date": "12/01",
+          "count": 6,
+          "return": 0.6
+        },
+        {
+          "date": "12/02",
+          "count": 2,
+          "return": 1.57
+        },
+        {
+          "date": "12/03",
+          "count": 9,
+          "return": -2.66
+        },
+        {
+          "date": "12/04",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/03",
-          "count": 1,
-          "return": -4.95
+          "date": "12/07",
+          "count": 0,
+          "return": null
         },
         {
-          "date": "9/04",
+          "date": "12/08",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/09",
+          "count": 2,
+          "return": -1.13
+        },
+        {
+          "date": "12/10",
+          "count": 1,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "被動元件",
+      "today": 0,
+      "rankReturn": null,
+      "recentCount": 65,
+      "activeDays": 9,
+      "avgReturn": -2.7756923076923075,
+      "cells": [
+        {
+          "date": "11/23",
           "count": 1,
           "return": 9.96
         },
         {
-          "date": "9/07",
+          "date": "11/24",
+          "count": 29,
+          "return": -8.47
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 9,
+          "return": 0.44
+        },
+        {
+          "date": "11/27",
           "count": 1,
+          "return": 3.59
+        },
+        {
+          "date": "11/30",
+          "count": 11,
+          "return": 6.4
+        },
+        {
+          "date": "12/01",
+          "count": 5,
+          "return": -1.74
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 7,
+          "return": -0.69
+        },
+        {
+          "date": "12/04",
+          "count": 1,
+          "return": -1.1
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 1,
+          "return": -8.07
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 0,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "半導體設備",
+      "today": 1,
+      "rankReturn": null,
+      "recentCount": 49,
+      "activeDays": 11,
+      "avgReturn": -2.7862500000000003,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 1,
+          "return": 9.88
+        },
+        {
+          "date": "11/24",
+          "count": 24,
+          "return": -6.52
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 4,
+          "return": -1.84
+        },
+        {
+          "date": "11/27",
+          "count": 1,
+          "return": 9.87
+        },
+        {
+          "date": "11/30",
+          "count": 8,
+          "return": 6.41
+        },
+        {
+          "date": "12/01",
+          "count": 4,
+          "return": -2.72
+        },
+        {
+          "date": "12/02",
+          "count": 1,
+          "return": -1.55
+        },
+        {
+          "date": "12/03",
+          "count": 2,
+          "return": -6.35
+        },
+        {
+          "date": "12/04",
+          "count": 1,
+          "return": -9.92
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 2,
+          "return": -2.94
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 1,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "面板光電",
+      "today": 0,
+      "rankReturn": null,
+      "recentCount": 54,
+      "activeDays": 9,
+      "avgReturn": -2.707407407407408,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 4,
+          "return": 4.8
+        },
+        {
+          "date": "11/24",
+          "count": 28,
+          "return": -7.69
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 1,
+          "return": 9.92
+        },
+        {
+          "date": "11/27",
+          "count": 2,
+          "return": 4.55
+        },
+        {
+          "date": "11/30",
+          "count": 8,
+          "return": 4.66
+        },
+        {
+          "date": "12/01",
+          "count": 4,
+          "return": -2.24
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 2,
+          "return": 3.45
+        },
+        {
+          "date": "12/04",
+          "count": 2,
+          "return": 0.39
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 3,
+          "return": -1.7
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 0,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "精密零組件",
+      "today": 3,
+      "rankReturn": null,
+      "recentCount": 41,
+      "activeDays": 8,
+      "avgReturn": -1.1042105263157893,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 2,
+          "return": 9.91
+        },
+        {
+          "date": "11/24",
+          "count": 21,
+          "return": -5.01
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 5,
+          "return": -0.19
+        },
+        {
+          "date": "11/27",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/30",
+          "count": 6,
+          "return": 6.97
+        },
+        {
+          "date": "12/01",
+          "count": 2,
+          "return": 0.47
+        },
+        {
+          "date": "12/02",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/03",
+          "count": 1,
+          "return": -4.45
+        },
+        {
+          "date": "12/04",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 1,
+          "return": 6.07
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 3,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "電腦週邊",
+      "today": 3,
+      "rankReturn": null,
+      "recentCount": 29,
+      "activeDays": 10,
+      "avgReturn": -3.9880769230769237,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 1,
+          "return": 10
+        },
+        {
+          "date": "11/24",
+          "count": 14,
+          "return": -7.6
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 1,
+          "return": -1.76
+        },
+        {
+          "date": "11/27",
+          "count": 2,
+          "return": -1.52
+        },
+        {
+          "date": "11/30",
+          "count": 2,
+          "return": 7.12
+        },
+        {
+          "date": "12/01",
+          "count": 1,
+          "return": -4.22
+        },
+        {
+          "date": "12/02",
+          "count": 1,
+          "return": 9.6
+        },
+        {
+          "date": "12/03",
+          "count": 3,
+          "return": -5.08
+        },
+        {
+          "date": "12/04",
+          "count": 1,
+          "return": -6.87
+        },
+        {
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 3,
+          "return": null
+        }
+      ]
+    },
+    {
+      "name": "光通訊",
+      "today": 0,
+      "rankReturn": null,
+      "recentCount": 46,
+      "activeDays": 7,
+      "avgReturn": -0.09108695652173936,
+      "cells": [
+        {
+          "date": "11/23",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/24",
+          "count": 14,
+          "return": -6.76
+        },
+        {
+          "date": "11/25",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "11/26",
+          "count": 3,
+          "return": 2.6
+        },
+        {
+          "date": "11/27",
+          "count": 2,
+          "return": 9.93
+        },
+        {
+          "date": "11/30",
+          "count": 12,
           "return": 8.24
         },
         {
-          "date": "9/08",
-          "count": 2,
-          "return": -5.27
+          "date": "12/01",
+          "count": 7,
+          "return": -2.63
         },
         {
-          "date": "9/09",
+          "date": "12/02",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/10",
+          "date": "12/03",
+          "count": 6,
+          "return": -3.13
+        },
+        {
+          "date": "12/04",
           "count": 0,
           "return": null
         },
         {
-          "date": "9/11",
+          "date": "12/07",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/08",
           "count": 2,
+          "return": 0.55
+        },
+        {
+          "date": "12/09",
+          "count": 0,
+          "return": null
+        },
+        {
+          "date": "12/10",
+          "count": 0,
           "return": null
         }
       ]
     }
   ],
-  "capturedAt": "2026-09-11T14:35:59.099Z",
+  "capturedAt": "2026-12-10T12:17:53.807Z",
   "sourceUrl": "https://chengwaye.com/stats"
 }
