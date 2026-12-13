@@ -1,34 +1,27 @@
 {
-  "date": "2026-11-14",
-  "headlineTitle": "盤前 LINE 轉貼版 11/16",
-  "capturedAt": "2026-11-13T18:02:43.012Z",
+  "date": "2026-12-14",
+  "headlineTitle": "盤前 LINE 轉貼版 12/14",
+  "capturedAt": "2026-12-13T20:45:25.751Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 3,
+    "進處置": 2,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "2314",
-      "name": "台揚",
+      "code": "1591",
+      "name": "駿吉-KY",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "5230",
-      "name": "雷笛克光學",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6108",
-      "name": "競國",
+      "code": "1799",
+      "name": "易威",
       "events": [
         "進處置"
       ]
