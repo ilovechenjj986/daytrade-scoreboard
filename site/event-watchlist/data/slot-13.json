@@ -1,27 +1,41 @@
 {
-  "date": "2026-10-17",
-  "headlineTitle": "盤前 LINE 轉貼版 10/19",
-  "capturedAt": "2026-10-16T18:51:56.179Z",
+  "date": "2026-12-16",
+  "headlineTitle": "盤前 LINE 轉貼版 12/16",
+  "capturedAt": "2026-12-15T17:47:39.265Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 2,
+    "進處置": 4,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "6217",
-      "name": "中探針",
+      "code": "3564",
+      "name": "其陽",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "6716",
-      "name": "應廣",
+      "code": "4198",
+      "name": "欣大健康",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6423",
+      "name": "億而得",
       "events": [
         "進處置"
       ]
