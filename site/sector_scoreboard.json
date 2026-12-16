@@ -1,10 +1,10 @@
 {
   "source": "https://chengwaye.com/nextday-performance",
-  "generatedAt": "2026-12-15 17:47:34 +00:00",
-  "limitDate": "2026/12/14",
-  "nextDate": "2026/12/15",
-  "stockCount": 32,
-  "sectorCount": 9,
+  "generatedAt": "2026-12-16 10:41:37 +00:00",
+  "limitDate": "2026/12/15",
+  "nextDate": "2026/12/16",
+  "stockCount": 33,
+  "sectorCount": 12,
   "scoring": {
     "續漲停": 2,
     "強續漲": 1,
@@ -14,13 +14,6 @@
   },
   "stocks": [
     {
-      "code": "6241",
-      "name": "鑫永洋",
-      "label": "續漲停",
-      "sector": "網通",
-      "score": 2
-    },
-    {
       "code": "2939",
       "name": "永邑-KY",
       "label": "續漲停",
@@ -28,38 +21,38 @@
       "score": 2
     },
     {
-      "code": "6221",
-      "name": "晉泰",
+      "code": "4924",
+      "name": "欣厚-KY",
+      "label": "續漲停",
+      "sector": "電腦週邊",
+      "score": 2
+    },
+    {
+      "code": "6910",
+      "name": "德鴻",
       "label": "續漲停",
       "sector": "軟體",
       "score": 2
     },
     {
-      "code": "7819",
-      "name": "精誠金融",
+      "code": "6241",
+      "name": "鑫永洋",
       "label": "續漲停",
-      "sector": "電子支付",
+      "sector": "網通",
       "score": 2
     },
     {
-      "code": "5212",
-      "name": "凌網",
+      "code": "6418",
+      "name": "詠昇",
       "label": "續漲停",
-      "sector": "軟體",
+      "sector": "連接器",
       "score": 2
     },
     {
-      "code": "6231",
-      "name": "系微",
-      "label": "強續漲",
-      "sector": "軟體",
-      "score": 1
-    },
-    {
-      "code": "3149",
-      "name": "正達",
+      "code": "7767",
+      "name": "仁大資訊",
       "label": "續漲停",
-      "sector": "面板光電",
+      "sector": "資訊服務",
       "score": 2
     },
     {
@@ -70,10 +63,10 @@
       "score": 2
     },
     {
-      "code": "7767",
-      "name": "仁大資訊",
+      "code": "6142",
+      "name": "友勁",
       "label": "續漲停",
-      "sector": "軟體",
+      "sector": "網通",
       "score": 2
     },
     {
@@ -84,163 +77,177 @@
       "score": 2
     },
     {
-      "code": "6416",
-      "name": "瑞祺電通",
-      "label": "續漲停",
-      "sector": "網通",
-      "score": 2
-    },
-    {
-      "code": "4198",
-      "name": "欣大健康",
-      "label": "強續漲",
-      "sector": "生技醫療",
-      "score": 1
+      "code": "3297",
+      "name": "杭特",
+      "label": "開高走低",
+      "sector": "安防設備",
+      "score": -1
     },
     {
       "code": "6697",
       "name": "東捷資訊",
-      "label": "續漲停",
+      "label": "直接跌",
       "sector": "軟體",
-      "score": 2
+      "score": -2
     },
     {
-      "code": "8045",
-      "name": "達運光電",
-      "label": "續漲停",
+      "code": "7819",
+      "name": "精誠金融",
+      "label": "弱續漲",
+      "sector": "電子支付",
+      "score": 0
+    },
+    {
+      "code": "5212",
+      "name": "凌網",
+      "label": "開高走低",
+      "sector": "軟體",
+      "score": -1
+    },
+    {
+      "code": "6874",
+      "name": "倍力",
+      "label": "弱續漲",
+      "sector": "軟體",
+      "score": 0
+    },
+    {
+      "code": "3149",
+      "name": "正達",
+      "label": "開高走低",
+      "sector": "面板光電",
+      "score": -1
+    },
+    {
+      "code": "6221",
+      "name": "晉泰",
+      "label": "直接跌",
+      "sector": "軟體",
+      "score": -2
+    },
+    {
+      "code": "8033",
+      "name": "雷虎",
+      "label": "開高走低",
+      "sector": "軍工",
+      "score": -1
+    },
+    {
+      "code": "6925",
+      "name": "意藍",
+      "label": "弱續漲",
+      "sector": "軟體",
+      "score": 0
+    },
+    {
+      "code": "2630",
+      "name": "亞航",
+      "label": "開高走低",
+      "sector": "航空維修",
+      "score": -1
+    },
+    {
+      "code": "6277",
+      "name": "宏正",
+      "label": "開高走低",
+      "sector": "電腦週邊",
+      "score": -1
+    },
+    {
+      "code": "6416",
+      "name": "瑞祺電通",
+      "label": "弱續漲",
       "sector": "網通",
-      "score": 2
-    },
-    {
-      "code": "5203",
-      "name": "訊連",
-      "label": "強續漲",
-      "sector": "軟體",
-      "score": 1
-    },
-    {
-      "code": "6423",
-      "name": "億而得",
-      "label": "強續漲",
-      "sector": "IC設計",
-      "score": 1
-    },
-    {
-      "code": "7765",
-      "name": "中華資安",
-      "label": "弱續漲",
-      "sector": "資安",
       "score": 0
     },
     {
-      "code": "7823",
-      "name": "奧義賽博-KY創",
-      "label": "強續漲",
-      "sector": "軟體",
-      "score": 1
-    },
-    {
-      "code": "3297",
-      "name": "杭特",
-      "label": "續漲停",
-      "sector": "安防設備",
-      "score": 2
-    },
-    {
-      "code": "6550",
-      "name": "北極星藥業-KY",
-      "label": "弱續漲",
-      "sector": "生技醫療",
-      "score": 0
-    },
-    {
-      "code": "6690",
-      "name": "安碁資訊",
-      "label": "強續漲",
-      "sector": "資安",
-      "score": 1
-    },
-    {
-      "code": "6598",
-      "name": "ABC-KY",
-      "label": "弱續漲",
-      "sector": "生技醫療",
-      "score": 0
-    },
-    {
-      "code": "3564",
-      "name": "其陽",
-      "label": "開高走低",
-      "sector": "資安",
-      "score": -1
-    },
-    {
-      "code": "6752",
-      "name": "叡揚",
-      "label": "開高走低",
-      "sector": "軟體",
-      "score": -1
-    },
-    {
-      "code": "7714",
-      "name": "創泓科技",
-      "label": "弱續漲",
-      "sector": "資安",
-      "score": 0
-    },
-    {
-      "code": "7782",
-      "name": "光速火箭",
+      "code": "5314",
+      "name": "世紀*",
       "label": "開高走低",
       "sector": "消費內需",
       "score": -1
     },
     {
-      "code": "8272",
-      "name": "全景軟體",
-      "label": "直接跌",
-      "sector": "軟體",
-      "score": -2
+      "code": "3718",
+      "name": "中光電投控",
+      "label": "開高走低",
+      "sector": "面板光電",
+      "score": -1
     },
     {
-      "code": "6245",
-      "name": "立端",
-      "label": "弱續漲",
+      "code": "8045",
+      "name": "達運光電",
+      "label": "開高走低",
       "sector": "網通",
-      "score": 0
+      "score": -1
     },
     {
-      "code": "6938",
-      "name": "藍新資訊",
+      "code": "6811",
+      "name": "宏碁資訊",
+      "label": "開高走低",
+      "sector": "軟體",
+      "score": -1
+    },
+    {
+      "code": "7547",
+      "name": "碩網",
       "label": "直接跌",
       "sector": "軟體",
       "score": -2
     },
     {
-      "code": "4174",
-      "name": "浩鼎",
-      "label": "直接跌",
-      "sector": "生技醫療",
-      "score": -2
+      "code": "7402",
+      "name": "邑錡",
+      "label": "開高走低",
+      "sector": "軍工",
+      "score": -1
     },
     {
-      "code": "3529",
-      "name": "力旺",
-      "label": "直接跌",
-      "sector": "IC設計",
-      "score": -2
-    },
-    {
-      "code": "6590",
-      "name": "普鴻",
-      "label": "直接跌",
+      "code": "8099",
+      "name": "大世科",
+      "label": "開高走低",
       "sector": "軟體",
+      "score": -1
+    },
+    {
+      "code": "6763",
+      "name": "綠界科技*",
+      "label": "開高走低",
+      "sector": "電子支付",
+      "score": -1
+    },
+    {
+      "code": "2374",
+      "name": "佳能",
+      "label": "直接跌",
+      "sector": "光學鏡頭",
+      "score": -2
+    },
+    {
+      "code": "6218",
+      "name": "豪勉",
+      "label": "開高走低",
+      "sector": "網通",
+      "score": -1
+    },
+    {
+      "code": "6751",
+      "name": "智聯服務",
+      "label": "直接跌",
+      "sector": "資訊服務",
+      "score": -2
+    },
+    {
+      "code": "2429",
+      "name": "銘旺科",
+      "label": "直接跌",
+      "sector": "軍工",
       "score": -2
     }
   ],
   "nonNegative": [
     {
-      "sector": "安防設備",
+      "sector": "連接器",
       "average": 2.0,
       "total": 2,
       "count": 1,
@@ -250,58 +257,6 @@
         "弱續漲": 0,
         "開高走低": 0,
         "直接跌": 0
-      }
-    },
-    {
-      "sector": "電子支付",
-      "average": 2.0,
-      "total": 2,
-      "count": 1,
-      "counts": {
-        "續漲停": 1,
-        "強續漲": 0,
-        "弱續漲": 0,
-        "開高走低": 0,
-        "直接跌": 0
-      }
-    },
-    {
-      "sector": "面板光電",
-      "average": 2.0,
-      "total": 2,
-      "count": 1,
-      "counts": {
-        "續漲停": 1,
-        "強續漲": 0,
-        "弱續漲": 0,
-        "開高走低": 0,
-        "直接跌": 0
-      }
-    },
-    {
-      "sector": "網通",
-      "average": 1.5,
-      "total": 6,
-      "count": 4,
-      "counts": {
-        "續漲停": 3,
-        "強續漲": 0,
-        "弱續漲": 1,
-        "開高走低": 0,
-        "直接跌": 0
-      }
-    },
-    {
-      "sector": "軟體",
-      "average": 0.615,
-      "total": 8,
-      "count": 13,
-      "counts": {
-        "續漲停": 6,
-        "強續漲": 3,
-        "弱續漲": 0,
-        "開高走低": 1,
-        "直接跌": 3
       }
     },
     {
@@ -318,41 +273,132 @@
       }
     },
     {
-      "sector": "資安",
-      "average": 0.0,
-      "total": 0,
-      "count": 4,
+      "sector": "電腦週邊",
+      "average": 0.5,
+      "total": 1,
+      "count": 2,
       "counts": {
-        "續漲停": 0,
-        "強續漲": 1,
-        "弱續漲": 2,
+        "續漲停": 1,
+        "強續漲": 0,
+        "弱續漲": 0,
         "開高走低": 1,
         "直接跌": 0
+      }
+    },
+    {
+      "sector": "網通",
+      "average": 0.4,
+      "total": 2,
+      "count": 5,
+      "counts": {
+        "續漲停": 2,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 2,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "資訊服務",
+      "average": 0.0,
+      "total": 0,
+      "count": 2,
+      "counts": {
+        "續漲停": 1,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 1
       }
     }
   ],
   "negative": [
     {
-      "sector": "生技醫療",
-      "average": -0.25,
-      "total": -1,
-      "count": 4,
+      "sector": "軟體",
+      "average": -0.273,
+      "total": -3,
+      "count": 11,
       "counts": {
-        "續漲停": 0,
-        "強續漲": 1,
+        "續漲停": 3,
+        "強續漲": 0,
         "弱續漲": 2,
-        "開高走低": 0,
-        "直接跌": 1
+        "開高走低": 3,
+        "直接跌": 3
       }
     },
     {
-      "sector": "IC設計",
+      "sector": "電子支付",
       "average": -0.5,
       "total": -1,
       "count": 2,
       "counts": {
         "續漲停": 0,
-        "強續漲": 1,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 1,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "面板光電",
+      "average": -1.0,
+      "total": -2,
+      "count": 2,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 2,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "安防設備",
+      "average": -1.0,
+      "total": -1,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 1,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "航空維修",
+      "average": -1.0,
+      "total": -1,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 1,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "軍工",
+      "average": -1.333,
+      "total": -4,
+      "count": 3,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 2,
+        "直接跌": 1
+      }
+    },
+    {
+      "sector": "光學鏡頭",
+      "average": -2.0,
+      "total": -2,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
         "弱續漲": 0,
         "開高走低": 0,
         "直接跌": 1
