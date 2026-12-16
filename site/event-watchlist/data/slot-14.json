@@ -1,83 +1,41 @@
 {
-  "date": "2026-11-17",
-  "headlineTitle": "盤前 LINE 轉貼版 11/17",
-  "capturedAt": "2026-11-16T20:40:17.790Z",
+  "date": "2026-12-17",
+  "headlineTitle": "盤前 LINE 轉貼版 12/17",
+  "capturedAt": "2026-12-16T16:36:35.645Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 10,
+    "進處置": 4,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "3661",
-      "name": "世芯-KY",
+      "code": "1795",
+      "name": "美時",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "3693",
-      "name": "營邦",
+      "code": "4979",
+      "name": "華星光",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "3715",
-      "name": "定穎投控",
+      "code": "6241",
+      "name": "鑫永洋",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "6140",
-      "name": "訊達",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6148",
-      "name": "驊宏資",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6510",
-      "name": "精測",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6697",
-      "name": "東捷資訊",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "7584",
-      "name": "樂意",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "7717",
-      "name": "萊德光電-KY",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "8089",
-      "name": "康全電訊",
+      "code": "8272",
+      "name": "全景軟體",
       "events": [
         "進處置"
       ]
