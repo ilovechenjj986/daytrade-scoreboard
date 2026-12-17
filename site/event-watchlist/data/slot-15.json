@@ -1,34 +1,55 @@
 {
-  "date": "2026-11-18",
-  "headlineTitle": "盤前 LINE 轉貼版 11/18",
-  "capturedAt": "2026-11-17T19:23:18.964Z",
+  "date": "2026-12-18",
+  "headlineTitle": "盤前 LINE 轉貼版 12/18",
+  "capturedAt": "2026-12-17T16:55:37.533Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 3,
+    "進處置": 6,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "2471",
-      "name": "資通",
+      "code": "2033",
+      "name": "佳大",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "3491",
-      "name": "昇達科",
+      "code": "2221",
+      "name": "大甲",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "4747",
-      "name": "強生*",
+      "code": "6614",
+      "name": "資拓宏宇",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "8272",
+      "name": "全景軟體",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "8932",
+      "name": "智通*",
       "events": [
         "進處置"
       ]
