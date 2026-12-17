@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-17",
+      "slot": 14,
+      "capturedAt": "2026-12-17T10:54:03.425Z",
+      "count": 122,
+      "file": "data/slot-14.json"
+    },
+    {
       "date": "2026-12-16",
       "slot": 13,
       "capturedAt": "2026-12-16T10:41:38.983Z",
@@ -139,13 +146,6 @@
       "capturedAt": "2026-11-18T14:18:08.723Z",
       "count": 37,
       "file": "data/slot-15.json"
-    },
-    {
-      "date": "2026-11-17",
-      "slot": 14,
-      "capturedAt": "2026-11-17T15:21:43.475Z",
-      "count": 11,
-      "file": "data/slot-14.json"
     },
     {
       "date": "2026-11-13",

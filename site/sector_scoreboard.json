@@ -1,10 +1,10 @@
 {
   "source": "https://chengwaye.com/nextday-performance",
-  "generatedAt": "2026-12-16 10:41:37 +00:00",
-  "limitDate": "2026/12/15",
-  "nextDate": "2026/12/16",
-  "stockCount": 33,
-  "sectorCount": 12,
+  "generatedAt": "2026-12-17 10:54:01 +00:00",
+  "limitDate": "2026/12/16",
+  "nextDate": "2026/12/17",
+  "stockCount": 53,
+  "sectorCount": 25,
   "scoring": {
     "續漲停": 2,
     "強續漲": 1,
@@ -14,38 +14,10 @@
   },
   "stocks": [
     {
-      "code": "2939",
-      "name": "永邑-KY",
+      "code": "6708",
+      "name": "天擎",
       "label": "續漲停",
-      "sector": "消費內需",
-      "score": 2
-    },
-    {
-      "code": "4924",
-      "name": "欣厚-KY",
-      "label": "續漲停",
-      "sector": "電腦週邊",
-      "score": 2
-    },
-    {
-      "code": "6910",
-      "name": "德鴻",
-      "label": "續漲停",
-      "sector": "軟體",
-      "score": 2
-    },
-    {
-      "code": "6241",
-      "name": "鑫永洋",
-      "label": "續漲停",
-      "sector": "網通",
-      "score": 2
-    },
-    {
-      "code": "6418",
-      "name": "詠昇",
-      "label": "續漲停",
-      "sector": "連接器",
+      "sector": "IC設計",
       "score": 2
     },
     {
@@ -56,18 +28,137 @@
       "score": 2
     },
     {
-      "code": "2471",
-      "name": "資通",
+      "code": "6213",
+      "name": "聯茂",
+      "label": "續漲停",
+      "sector": "PCB",
+      "score": 2
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "label": "續漲停",
+      "sector": "記憶體",
+      "score": 2
+    },
+    {
+      "code": "8088",
+      "name": "品安",
+      "label": "續漲停",
+      "sector": "記憶體",
+      "score": 2
+    },
+    {
+      "code": "3563",
+      "name": "牧德",
+      "label": "續漲停",
+      "sector": "機械",
+      "score": 2
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "label": "續漲停",
+      "sector": "精密零組件",
+      "score": 2
+    },
+    {
+      "code": "6231",
+      "name": "系微",
       "label": "續漲停",
       "sector": "軟體",
       "score": 2
     },
     {
-      "code": "6142",
-      "name": "友勁",
+      "code": "2939",
+      "name": "永邑-KY",
+      "label": "弱續漲",
+      "sector": "消費內需",
+      "score": 0
+    },
+    {
+      "code": "6533",
+      "name": "晶心科",
+      "label": "續漲停",
+      "sector": "IC設計",
+      "score": 2
+    },
+    {
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "label": "續漲停",
+      "sector": "PCB",
+      "score": 2
+    },
+    {
+      "code": "2465",
+      "name": "麗臺",
+      "label": "續漲停",
+      "sector": "電腦週邊",
+      "score": 2
+    },
+    {
+      "code": "3485",
+      "name": "敘豐",
+      "label": "續漲停",
+      "sector": "PCB設備",
+      "score": 2
+    },
+    {
+      "code": "5274",
+      "name": "信驊",
+      "label": "續漲停",
+      "sector": "IC設計",
+      "score": 2
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "label": "續漲停",
+      "sector": "連接器",
+      "score": 2
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
       "label": "續漲停",
       "sector": "網通",
       "score": 2
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "label": "續漲停",
+      "sector": "電力設備",
+      "score": 2
+    },
+    {
+      "code": "6215",
+      "name": "和椿",
+      "label": "續漲停",
+      "sector": "機械",
+      "score": 2
+    },
+    {
+      "code": "6910",
+      "name": "德鴻",
+      "label": "弱續漲",
+      "sector": "軟體",
+      "score": 0
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "label": "弱續漲",
+      "sector": "IC設計",
+      "score": 0
+    },
+    {
+      "code": "6142",
+      "name": "友勁",
+      "label": "強續漲",
+      "sector": "網通",
+      "score": 1
     },
     {
       "code": "6614",
@@ -77,177 +168,252 @@
       "score": 2
     },
     {
-      "code": "3297",
-      "name": "杭特",
-      "label": "開高走低",
-      "sector": "安防設備",
-      "score": -1
+      "code": "8926",
+      "name": "台汽電",
+      "label": "強續漲",
+      "sector": "天然氣能源",
+      "score": 1
     },
     {
-      "code": "6697",
-      "name": "東捷資訊",
-      "label": "直接跌",
-      "sector": "軟體",
-      "score": -2
-    },
-    {
-      "code": "7819",
-      "name": "精誠金融",
+      "code": "3036",
+      "name": "文曄",
       "label": "弱續漲",
-      "sector": "電子支付",
+      "sector": "電子通路",
       "score": 0
     },
     {
-      "code": "5212",
-      "name": "凌網",
-      "label": "開高走低",
-      "sector": "軟體",
-      "score": -1
+      "code": "3260",
+      "name": "威剛",
+      "label": "強續漲",
+      "sector": "電子零組件",
+      "score": 1
     },
     {
-      "code": "6874",
-      "name": "倍力",
+      "code": "6669",
+      "name": "緯穎",
       "label": "弱續漲",
-      "sector": "軟體",
+      "sector": "資料中心",
       "score": 0
     },
     {
-      "code": "3149",
-      "name": "正達",
+      "code": "2434",
+      "name": "統懋",
+      "label": "弱續漲",
+      "sector": "電子零組件",
+      "score": 0
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "label": "續漲停",
+      "sector": "記憶體",
+      "score": 2
+    },
+    {
+      "code": "7728",
+      "name": "光焱科技",
       "label": "開高走低",
+      "sector": "半導體設備",
+      "score": -1
+    },
+    {
+      "code": "6241",
+      "name": "鑫永洋",
+      "label": "續漲停",
+      "sector": "網通",
+      "score": 2
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "label": "弱續漲",
+      "sector": "記憶體",
+      "score": 0
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "label": "弱續漲",
+      "sector": "IC設計",
+      "score": 0
+    },
+    {
+      "code": "8227",
+      "name": "巨有科技",
+      "label": "強續漲",
+      "sector": "IC設計",
+      "score": 1
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "label": "開高走低",
+      "sector": "IC設計",
+      "score": -1
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "label": "弱續漲",
+      "sector": "晶圓代工",
+      "score": 0
+    },
+    {
+      "code": "3691",
+      "name": "碩禾",
+      "label": "弱續漲",
+      "sector": "綠能",
+      "score": 0
+    },
+    {
+      "code": "6418",
+      "name": "詠昇",
+      "label": "開高走低",
+      "sector": "連接器",
+      "score": -1
+    },
+    {
+      "code": "2409",
+      "name": "友達",
+      "label": "弱續漲",
       "sector": "面板光電",
-      "score": -1
-    },
-    {
-      "code": "6221",
-      "name": "晉泰",
-      "label": "直接跌",
-      "sector": "軟體",
-      "score": -2
-    },
-    {
-      "code": "8033",
-      "name": "雷虎",
-      "label": "開高走低",
-      "sector": "軍工",
-      "score": -1
-    },
-    {
-      "code": "6925",
-      "name": "意藍",
-      "label": "弱續漲",
-      "sector": "軟體",
       "score": 0
     },
     {
-      "code": "2630",
-      "name": "亞航",
-      "label": "開高走低",
-      "sector": "航空維修",
-      "score": -1
+      "code": "6290",
+      "name": "良維",
+      "label": "弱續漲",
+      "sector": "連接器",
+      "score": 0
     },
     {
-      "code": "6277",
-      "name": "宏正",
+      "code": "6643",
+      "name": "M31",
+      "label": "弱續漲",
+      "sector": "IC設計",
+      "score": 0
+    },
+    {
+      "code": "1595",
+      "name": "川寶",
+      "label": "弱續漲",
+      "sector": "PCB設備",
+      "score": 0
+    },
+    {
+      "code": "4924",
+      "name": "欣厚-KY",
       "label": "開高走低",
       "sector": "電腦週邊",
       "score": -1
     },
     {
-      "code": "6416",
-      "name": "瑞祺電通",
+      "code": "7786",
+      "name": "東方風能",
+      "label": "強續漲",
+      "sector": "綠能",
+      "score": 1
+    },
+    {
+      "code": "5269",
+      "name": "祥碩",
+      "label": "弱續漲",
+      "sector": "IC設計",
+      "score": 0
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "label": "開高走低",
+      "sector": "IC設計",
+      "score": -1
+    },
+    {
+      "code": "7717",
+      "name": "萊德光電-KY",
+      "label": "開高走低",
+      "sector": "光通訊",
+      "score": -1
+    },
+    {
+      "code": "2471",
+      "name": "資通",
+      "label": "開高走低",
+      "sector": "軟體",
+      "score": -1
+    },
+    {
+      "code": "4743",
+      "name": "合一",
+      "label": "開高走低",
+      "sector": "生技醫療",
+      "score": -1
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "label": "弱續漲",
+      "sector": "封測",
+      "score": 0
+    },
+    {
+      "code": "5251",
+      "name": "天鉞電",
+      "label": "開高走低",
+      "sector": "安防設備",
+      "score": -1
+    },
+    {
+      "code": "3027",
+      "name": "盛達",
       "label": "弱續漲",
       "sector": "網通",
       "score": 0
     },
     {
-      "code": "5314",
-      "name": "世紀*",
+      "code": "5483",
+      "name": "中美晶",
       "label": "開高走低",
-      "sector": "消費內需",
+      "sector": "綠能",
       "score": -1
     },
     {
-      "code": "3718",
-      "name": "中光電投控",
-      "label": "開高走低",
-      "sector": "面板光電",
-      "score": -1
-    },
-    {
-      "code": "8045",
-      "name": "達運光電",
-      "label": "開高走低",
-      "sector": "網通",
-      "score": -1
-    },
-    {
-      "code": "6811",
-      "name": "宏碁資訊",
-      "label": "開高走低",
-      "sector": "軟體",
-      "score": -1
-    },
-    {
-      "code": "7547",
-      "name": "碩網",
+      "code": "7769",
+      "name": "鴻勁",
       "label": "直接跌",
-      "sector": "軟體",
-      "score": -2
-    },
-    {
-      "code": "7402",
-      "name": "邑錡",
-      "label": "開高走低",
-      "sector": "軍工",
-      "score": -1
-    },
-    {
-      "code": "8099",
-      "name": "大世科",
-      "label": "開高走低",
-      "sector": "軟體",
-      "score": -1
-    },
-    {
-      "code": "6763",
-      "name": "綠界科技*",
-      "label": "開高走低",
-      "sector": "電子支付",
-      "score": -1
-    },
-    {
-      "code": "2374",
-      "name": "佳能",
-      "label": "直接跌",
-      "sector": "光學鏡頭",
-      "score": -2
-    },
-    {
-      "code": "6218",
-      "name": "豪勉",
-      "label": "開高走低",
-      "sector": "網通",
-      "score": -1
-    },
-    {
-      "code": "6751",
-      "name": "智聯服務",
-      "label": "直接跌",
-      "sector": "資訊服務",
-      "score": -2
-    },
-    {
-      "code": "2429",
-      "name": "銘旺科",
-      "label": "直接跌",
-      "sector": "軍工",
+      "sector": "半導體設備",
       "score": -2
     }
   ],
   "nonNegative": [
     {
-      "sector": "連接器",
+      "sector": "PCB",
+      "average": 2.0,
+      "total": 4,
+      "count": 2,
+      "counts": {
+        "續漲停": 2,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "機械",
+      "average": 2.0,
+      "total": 4,
+      "count": 2,
+      "counts": {
+        "續漲停": 2,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "精密零組件",
       "average": 2.0,
       "total": 2,
       "count": 1,
@@ -260,15 +426,119 @@
       }
     },
     {
-      "sector": "消費內需",
-      "average": 0.5,
-      "total": 1,
-      "count": 2,
+      "sector": "資訊服務",
+      "average": 2.0,
+      "total": 2,
+      "count": 1,
       "counts": {
         "續漲停": 1,
         "強續漲": 0,
         "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "電力設備",
+      "average": 2.0,
+      "total": 2,
+      "count": 1,
+      "counts": {
+        "續漲停": 1,
+        "強續漲": 0,
+        "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "記憶體",
+      "average": 1.5,
+      "total": 6,
+      "count": 4,
+      "counts": {
+        "續漲停": 3,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "網通",
+      "average": 1.25,
+      "total": 5,
+      "count": 4,
+      "counts": {
+        "續漲停": 2,
+        "強續漲": 1,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "PCB設備",
+      "average": 1.0,
+      "total": 2,
+      "count": 2,
+      "counts": {
+        "續漲停": 1,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "天然氣能源",
+      "average": 1.0,
+      "total": 1,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 1,
+        "弱續漲": 0,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "軟體",
+      "average": 0.75,
+      "total": 3,
+      "count": 4,
+      "counts": {
+        "續漲停": 2,
+        "強續漲": 0,
+        "弱續漲": 1,
         "開高走低": 1,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "IC設計",
+      "average": 0.5,
+      "total": 5,
+      "count": 10,
+      "counts": {
+        "續漲停": 3,
+        "強續漲": 1,
+        "弱續漲": 4,
+        "開高走低": 2,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "電子零組件",
+      "average": 0.5,
+      "total": 1,
+      "count": 2,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 1,
+        "弱續漲": 1,
+        "開高走低": 0,
         "直接跌": 0
       }
     },
@@ -286,53 +556,12 @@
       }
     },
     {
-      "sector": "網通",
-      "average": 0.4,
-      "total": 2,
-      "count": 5,
-      "counts": {
-        "續漲停": 2,
-        "強續漲": 0,
-        "弱續漲": 1,
-        "開高走低": 2,
-        "直接跌": 0
-      }
-    },
-    {
-      "sector": "資訊服務",
-      "average": 0.0,
-      "total": 0,
-      "count": 2,
+      "sector": "連接器",
+      "average": 0.333,
+      "total": 1,
+      "count": 3,
       "counts": {
         "續漲停": 1,
-        "強續漲": 0,
-        "弱續漲": 0,
-        "開高走低": 0,
-        "直接跌": 1
-      }
-    }
-  ],
-  "negative": [
-    {
-      "sector": "軟體",
-      "average": -0.273,
-      "total": -3,
-      "count": 11,
-      "counts": {
-        "續漲停": 3,
-        "強續漲": 0,
-        "弱續漲": 2,
-        "開高走低": 3,
-        "直接跌": 3
-      }
-    },
-    {
-      "sector": "電子支付",
-      "average": -0.5,
-      "total": -1,
-      "count": 2,
-      "counts": {
-        "續漲停": 0,
         "強續漲": 0,
         "弱續漲": 1,
         "開高走低": 1,
@@ -340,15 +569,108 @@
       }
     },
     {
+      "sector": "綠能",
+      "average": 0.0,
+      "total": 0,
+      "count": 3,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 1,
+        "弱續漲": 1,
+        "開高走低": 1,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "封測",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "晶圓代工",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "消費內需",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "資料中心",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
+      "sector": "電子通路",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    },
+    {
       "sector": "面板光電",
+      "average": 0.0,
+      "total": 0,
+      "count": 1,
+      "counts": {
+        "續漲停": 0,
+        "強續漲": 0,
+        "弱續漲": 1,
+        "開高走低": 0,
+        "直接跌": 0
+      }
+    }
+  ],
+  "negative": [
+    {
+      "sector": "光通訊",
       "average": -1.0,
-      "total": -2,
-      "count": 2,
+      "total": -1,
+      "count": 1,
       "counts": {
         "續漲停": 0,
         "強續漲": 0,
         "弱續漲": 0,
-        "開高走低": 2,
+        "開高走低": 1,
         "直接跌": 0
       }
     },
@@ -366,7 +688,7 @@
       }
     },
     {
-      "sector": "航空維修",
+      "sector": "生技醫療",
       "average": -1.0,
       "total": -1,
       "count": 1,
@@ -379,28 +701,15 @@
       }
     },
     {
-      "sector": "軍工",
-      "average": -1.333,
-      "total": -4,
-      "count": 3,
+      "sector": "半導體設備",
+      "average": -1.5,
+      "total": -3,
+      "count": 2,
       "counts": {
         "續漲停": 0,
         "強續漲": 0,
         "弱續漲": 0,
-        "開高走低": 2,
-        "直接跌": 1
-      }
-    },
-    {
-      "sector": "光學鏡頭",
-      "average": -2.0,
-      "total": -2,
-      "count": 1,
-      "counts": {
-        "續漲停": 0,
-        "強續漲": 0,
-        "弱續漲": 0,
-        "開高走低": 0,
+        "開高走低": 1,
         "直接跌": 1
       }
     }
