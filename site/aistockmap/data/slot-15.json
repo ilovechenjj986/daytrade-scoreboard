@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "capturedAt": "2026-12-18T10:09:08.365Z",
+  "capturedAt": "2026-12-18T16:30:56.952Z",
   "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
-  "contentHash": "3a8697bfe07a3508f16c1bb2a36cb151432677a2bc19f998368bea9ac9af0f54",
+  "contentHash": "c29418d396d3ee4c8a43e8e5947fd3c08e4f4846cb2ba9ec1de75a0b09144c4d",
   "changeThreshold": 1,
   "complete": false,
   "availableViewIds": [
@@ -547,6 +547,11 @@
         "change": -1.72
       },
       {
+        "name": "企業軟體",
+        "companies": 13,
+        "change": -1.72
+      },
+      {
         "name": "電容器",
         "companies": 13,
         "change": -1.77
@@ -585,11 +590,6 @@
         "name": "記憶體模組",
         "companies": 11,
         "change": -1.95
-      },
-      {
-        "name": "企業軟體",
-        "companies": 10,
-        "change": -2.22
       },
       {
         "name": "HBM 記憶體",
@@ -1211,11 +1211,6 @@
           "change": 5.89
         },
         {
-          "name": "企業軟體",
-          "companies": 10,
-          "change": 5.4
-        },
-        {
           "name": "備援電池",
           "companies": 10,
           "change": 5.28
@@ -1394,6 +1389,11 @@
           "name": "封裝量測",
           "companies": 16,
           "change": 2.36
+        },
+        {
+          "name": "企業軟體",
+          "companies": 13,
+          "change": 2.31
         },
         {
           "name": "高速連接器",
@@ -1635,11 +1635,6 @@
           "change": 19.05
         },
         {
-          "name": "企業軟體",
-          "companies": 10,
-          "change": 13.9
-        },
-        {
           "name": "系統整合",
           "companies": 10,
           "change": 11.85
@@ -1648,6 +1643,11 @@
           "name": "雲端服務",
           "companies": 9,
           "change": 9.76
+        },
+        {
+          "name": "企業軟體",
+          "companies": 13,
+          "change": 6.95
         },
         {
           "name": "網通設備",
