@@ -1,5 +1,5 @@
 {
-  "status": "success",
-  "detail": "已保存 2026-12-19，四個檢視皆已更新",
-  "updatedAt": "2026-12-20T09:42:37.627Z"
+  "status": "skipped",
+  "detail": "週日不執行擷取",
+  "updatedAt": "2026-12-20T11:48:07.384Z"
 }
