@@ -1,125 +1,34 @@
 {
-  "date": "2026-11-22",
-  "headlineTitle": "盤前 LINE 轉貼版 11/23",
-  "capturedAt": "2026-11-21T17:45:54.424Z",
+  "date": "2026-12-22",
+  "headlineTitle": "盤前 LINE 轉貼版 12/22",
+  "capturedAt": "2026-12-21T19:56:54.428Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 16,
+    "進處置": 3,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "1569",
-      "name": "濱川",
+      "code": "2221",
+      "name": "大甲",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "1795",
-      "name": "美時",
+      "code": "4198",
+      "name": "欣大健康",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "3081",
-      "name": "聯亞",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "3162",
-      "name": "精確",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "3363",
-      "name": "上詮",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "4566",
-      "name": "時碩工業",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "4741",
-      "name": "泓瀚",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "4927",
-      "name": "泰鼎-KY",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "5432",
-      "name": "新門",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6451",
-      "name": "訊芯-KY",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6620",
-      "name": "漢達",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "6715",
-      "name": "嘉基",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "7856",
-      "name": "漢測",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "8042",
-      "name": "金山電",
-      "events": [
-        "進處置"
-      ]
-    },
-    {
-      "code": "8996",
-      "name": "高力",
+      "code": "7767",
+      "name": "仁大資訊",
       "events": [
         "進處置"
       ]
