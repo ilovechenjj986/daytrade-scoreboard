@@ -3,26 +3,26 @@
     {
       "date": "2026-12-22",
       "slot": 19,
-      "capturedAt": "2026-12-22T12:54:11.220Z",
+      "capturedAt": "2026-12-22T22:50:59.454Z",
       "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
       "file": "data/slot-19.json",
-      "contentHash": "6285e33690a365603a5481d49737a902c105b3830ebdfdab339749f5f4124995",
+      "contentHash": "6082b1ba126c411dfb7f331e53162ef007670ac41dbf5604242e08d49888dd01",
       "changeThreshold": 1,
-      "complete": false,
+      "complete": true,
       "availableViewIds": [
         "tw-day",
         "tw-week",
-        "tw-month"
-      ],
-      "pendingViewIds": [
+        "tw-month",
         "us-day"
       ],
+      "pendingViewIds": [],
       "starredIndustryCount": 1,
       "dailyStarredIndustryCount": 56,
       "counts": {
         "tw-day": 97,
         "tw-week": 97,
-        "tw-month": 97
+        "tw-month": 97,
+        "us-day": 86
       }
     },
     {
