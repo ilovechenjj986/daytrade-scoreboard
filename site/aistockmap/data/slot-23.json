@@ -1,17 +1,17 @@
 {
   "date": "2026-12-26",
-  "capturedAt": "2026-12-26T11:13:13.988Z",
+  "capturedAt": "2026-12-26T16:40:29.427Z",
   "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
-  "contentHash": "f98890718ae5687053735b509416641745cab794c5f52cad4709ca48416e72e6",
+  "contentHash": "6e05201e22ce6b1600590db8f2b72cecc33b84147a3d450f6695f05eb5ebafee",
   "changeThreshold": 1,
   "complete": false,
   "availableViewIds": [
-    "tw-day"
+    "tw-day",
+    "us-day"
   ],
   "pendingViewIds": [
     "tw-week",
-    "tw-month",
-    "us-day"
+    "tw-month"
   ],
   "signals": {
     "twDayUpPeriodDown": {
@@ -1167,6 +1167,450 @@
           "name": "HPC 網通晶片",
           "companies": 14,
           "change": -1.66
+        }
+      ]
+    },
+    {
+      "id": "us-day",
+      "title": "美股單日",
+      "market": "美股",
+      "period": "單日",
+      "sourceUpdatedAt": null,
+      "industries": [
+        {
+          "name": "加密貨幣",
+          "companies": 9,
+          "change": 3.67
+        },
+        {
+          "name": "太陽能與儲能",
+          "companies": 9,
+          "change": 3.58
+        },
+        {
+          "name": "人形機器人",
+          "companies": 9,
+          "change": 2.73
+        },
+        {
+          "name": "關鍵礦產",
+          "companies": 8,
+          "change": 2.62
+        },
+        {
+          "name": "數位廣告",
+          "companies": 8,
+          "change": 2.49
+        },
+        {
+          "name": "算力租賃",
+          "companies": 9,
+          "change": 1.87
+        },
+        {
+          "name": "天然氣",
+          "companies": 13,
+          "change": 1.86
+        },
+        {
+          "name": "串流娛樂",
+          "companies": 5,
+          "change": 1.8
+        },
+        {
+          "name": "電信服務",
+          "companies": 10,
+          "change": 1.64
+        },
+        {
+          "name": "企業軟體",
+          "companies": 14,
+          "change": 1.6
+        },
+        {
+          "name": "工業設計軟體",
+          "companies": 5,
+          "change": 1.56
+        },
+        {
+          "name": "私募基金",
+          "companies": 17,
+          "change": 1.56
+        },
+        {
+          "name": "量子運算",
+          "companies": 9,
+          "change": 1.42
+        },
+        {
+          "name": "經銷與售後",
+          "companies": 11,
+          "change": 1.39
+        },
+        {
+          "name": "國防科技",
+          "companies": 20,
+          "change": 1.36
+        },
+        {
+          "name": "研發外包",
+          "companies": 9,
+          "change": 1.34
+        },
+        {
+          "name": "金融科技",
+          "companies": 13,
+          "change": 1.29
+        },
+        {
+          "name": "車廠與零件",
+          "companies": 11,
+          "change": 1.26
+        },
+        {
+          "name": "雲端巨頭",
+          "companies": 5,
+          "change": 1.17
+        },
+        {
+          "name": "AI 模型",
+          "companies": 6,
+          "change": 1.12
+        },
+        {
+          "name": "旅遊住宿",
+          "companies": 4,
+          "change": 1.09
+        },
+        {
+          "name": "航空運輸",
+          "companies": 13,
+          "change": 1.08
+        },
+        {
+          "name": "網路資安",
+          "companies": 18,
+          "change": 1.08
+        },
+        {
+          "name": "核能發電",
+          "companies": 18,
+          "change": 1.07
+        },
+        {
+          "name": "博弈平台",
+          "companies": 11,
+          "change": 1.07
+        },
+        {
+          "name": "廢棄物處理",
+          "companies": 3,
+          "change": 1.06
+        },
+        {
+          "name": "保險公司",
+          "companies": 9,
+          "change": 1.02
+        },
+        {
+          "name": "電玩遊戲",
+          "companies": 7,
+          "change": 1.02
+        },
+        {
+          "name": "減肥藥",
+          "companies": 10,
+          "change": 0.99
+        },
+        {
+          "name": "消費電子",
+          "companies": 10,
+          "change": 0.97
+        },
+        {
+          "name": "醫療器材",
+          "companies": 8,
+          "change": 0.95
+        },
+        {
+          "name": "雲端通訊客服",
+          "companies": 7,
+          "change": 0.94
+        },
+        {
+          "name": "IT 服務",
+          "companies": 12,
+          "change": 0.93
+        },
+        {
+          "name": "生技工具",
+          "companies": 9,
+          "change": 0.91
+        },
+        {
+          "name": "醫療保險",
+          "companies": 11,
+          "change": 0.9
+        },
+        {
+          "name": "證券交易所",
+          "companies": 14,
+          "change": 0.85
+        },
+        {
+          "name": "石油天然氣",
+          "companies": 12,
+          "change": 0.84
+        },
+        {
+          "name": "民生消費",
+          "companies": 16,
+          "change": 0.84
+        },
+        {
+          "name": "住宅房市",
+          "companies": 17,
+          "change": 0.81
+        },
+        {
+          "name": "社群媒體",
+          "companies": 5,
+          "change": 0.8
+        },
+        {
+          "name": "水資源",
+          "companies": 15,
+          "change": 0.78
+        },
+        {
+          "name": "大型藥廠",
+          "companies": 17,
+          "change": 0.77
+        },
+        {
+          "name": "IC 設計軟體",
+          "companies": 3,
+          "change": 0.77
+        },
+        {
+          "name": "重工機械",
+          "companies": 14,
+          "change": 0.76
+        },
+        {
+          "name": "公用事業",
+          "companies": 13,
+          "change": 0.72
+        },
+        {
+          "name": "銀行金融",
+          "companies": 9,
+          "change": 0.7
+        },
+        {
+          "name": "電動車與自駕",
+          "companies": 16,
+          "change": 0.64
+        },
+        {
+          "name": "鋼鐵與合金",
+          "companies": 12,
+          "change": 0.64
+        },
+        {
+          "name": "資料庫軟體",
+          "companies": 10,
+          "change": 0.61
+        },
+        {
+          "name": "醫院照護",
+          "companies": 7,
+          "change": 0.59
+        },
+        {
+          "name": "化工材料",
+          "companies": 18,
+          "change": 0.56
+        },
+        {
+          "name": "電商平台",
+          "companies": 8,
+          "change": 0.54
+        },
+        {
+          "name": "伺服器組裝",
+          "companies": 7,
+          "change": 0.53
+        },
+        {
+          "name": "金銀礦商",
+          "companies": 7,
+          "change": 0.52
+        },
+        {
+          "name": "航太製造",
+          "companies": 13,
+          "change": 0.51
+        },
+        {
+          "name": "貨運物流",
+          "companies": 18,
+          "change": 0.4
+        },
+        {
+          "name": "IC 通路",
+          "companies": 8,
+          "change": 0.19
+        },
+        {
+          "name": "網路交換器",
+          "companies": 8,
+          "change": 0.14
+        },
+        {
+          "name": "工廠自動化",
+          "companies": 7,
+          "change": 0.11
+        },
+        {
+          "name": "生技新藥",
+          "companies": 17,
+          "change": 0.08
+        },
+        {
+          "name": "電力設備",
+          "companies": 12,
+          "change": 0.07
+        },
+        {
+          "name": "機房地產",
+          "companies": 6,
+          "change": 0.07
+        },
+        {
+          "name": "零售通路",
+          "companies": 20,
+          "change": -0.03
+        },
+        {
+          "name": "機房營建",
+          "companies": 13,
+          "change": -0.04
+        },
+        {
+          "name": "邊緣 AI 晶片",
+          "companies": 8,
+          "change": -0.17
+        },
+        {
+          "name": "機房散熱",
+          "companies": 10,
+          "change": -0.18
+        },
+        {
+          "name": "機房供電",
+          "companies": 9,
+          "change": -0.25
+        },
+        {
+          "name": "CPU 處理器",
+          "companies": 6,
+          "change": -0.38
+        },
+        {
+          "name": "太空衛星",
+          "companies": 21,
+          "change": -0.48
+        },
+        {
+          "name": "記憶體",
+          "companies": 9,
+          "change": -0.61
+        },
+        {
+          "name": "PCB 電路板",
+          "companies": 6,
+          "change": -0.67
+        },
+        {
+          "name": "類比晶片",
+          "companies": 11,
+          "change": -0.69
+        },
+        {
+          "name": "半導體材料",
+          "companies": 9,
+          "change": -0.7
+        },
+        {
+          "name": "先進封裝",
+          "companies": 4,
+          "change": -0.77
+        },
+        {
+          "name": "射頻晶片",
+          "companies": 6,
+          "change": -0.85
+        },
+        {
+          "name": "GPU 晶片",
+          "companies": 7,
+          "change": -0.91
+        },
+        {
+          "name": "ASIC 晶片",
+          "companies": 4,
+          "change": -0.95
+        },
+        {
+          "name": "銅鋁金屬",
+          "companies": 8,
+          "change": -1.02
+        },
+        {
+          "name": "玻璃基板",
+          "companies": 10,
+          "change": -1.13
+        },
+        {
+          "name": "高速連接器",
+          "companies": 6,
+          "change": -1.13
+        },
+        {
+          "name": "電源晶片",
+          "companies": 4,
+          "change": -1.19
+        },
+        {
+          "name": "晶圓廠設備",
+          "companies": 9,
+          "change": -1.27
+        },
+        {
+          "name": "第三代半導體",
+          "companies": 7,
+          "change": -1.28
+        },
+        {
+          "name": "被動元件",
+          "companies": 8,
+          "change": -1.34
+        },
+        {
+          "name": "晶圓代工",
+          "companies": 4,
+          "change": -1.83
+        },
+        {
+          "name": "光通訊",
+          "companies": 15,
+          "change": -1.99
+        },
+        {
+          "name": "測試設備",
+          "companies": 5,
+          "change": -2.97
         }
       ]
     }
