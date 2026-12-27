@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "capturedAt": "2026-12-26T16:40:29.427Z",
+  "capturedAt": "2026-12-27T04:06:42.580Z",
   "sourceUrl": "https://aistockmap.com/?activeTab=heatmap",
-  "contentHash": "6e05201e22ce6b1600590db8f2b72cecc33b84147a3d450f6695f05eb5ebafee",
+  "contentHash": "59d0b06c1a923ed32e358b1b760ce1e7a277e08465fa23c5553a81d0628ded0f",
   "changeThreshold": 1,
   "complete": false,
   "availableViewIds": [
@@ -275,8 +275,8 @@
       },
       {
         "name": "伺服器機殼",
-        "companies": 12,
-        "change": 1.67
+        "companies": 13,
+        "change": 1.63
       },
       {
         "name": "自行車",
@@ -1213,6 +1213,11 @@
           "change": 1.86
         },
         {
+          "name": "鞋服品牌",
+          "companies": 5,
+          "change": 1.83
+        },
+        {
           "name": "串流娛樂",
           "companies": 5,
           "change": 1.8
@@ -1268,6 +1273,11 @@
           "change": 1.26
         },
         {
+          "name": "保險公司",
+          "companies": 14,
+          "change": 1.18
+        },
+        {
           "name": "雲端巨頭",
           "companies": 5,
           "change": 1.17
@@ -1276,11 +1286,6 @@
           "name": "AI 模型",
           "companies": 6,
           "change": 1.12
-        },
-        {
-          "name": "旅遊住宿",
-          "companies": 4,
-          "change": 1.09
         },
         {
           "name": "航空運輸",
@@ -1308,14 +1313,19 @@
           "change": 1.06
         },
         {
-          "name": "保險公司",
-          "companies": 9,
-          "change": 1.02
+          "name": "商用地產",
+          "companies": 6,
+          "change": 1.05
         },
         {
           "name": "電玩遊戲",
           "companies": 7,
           "change": 1.02
+        },
+        {
+          "name": "連鎖餐飲",
+          "companies": 6,
+          "change": 1
         },
         {
           "name": "減肥藥",
@@ -1328,11 +1338,6 @@
           "change": 0.97
         },
         {
-          "name": "醫療器材",
-          "companies": 8,
-          "change": 0.95
-        },
-        {
           "name": "雲端通訊客服",
           "companies": 7,
           "change": 0.94
@@ -1341,6 +1346,11 @@
           "name": "IT 服務",
           "companies": 12,
           "change": 0.93
+        },
+        {
+          "name": "石油天然氣",
+          "companies": 16,
+          "change": 0.92
         },
         {
           "name": "生技工具",
@@ -1358,8 +1368,13 @@
           "change": 0.85
         },
         {
-          "name": "石油天然氣",
-          "companies": 12,
+          "name": "醫療器材",
+          "companies": 14,
+          "change": 0.84
+        },
+        {
+          "name": "公用事業",
+          "companies": 18,
           "change": 0.84
         },
         {
@@ -1393,19 +1408,19 @@
           "change": 0.77
         },
         {
+          "name": "旅遊住宿",
+          "companies": 9,
+          "change": 0.76
+        },
+        {
           "name": "重工機械",
           "companies": 14,
           "change": 0.76
         },
         {
-          "name": "公用事業",
-          "companies": 13,
-          "change": 0.72
-        },
-        {
           "name": "銀行金融",
-          "companies": 9,
-          "change": 0.7
+          "companies": 14,
+          "change": 0.76
         },
         {
           "name": "電動車與自駕",
