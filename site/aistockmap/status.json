@@ -1,5 +1,5 @@
 {
-  "status": "success",
-  "detail": "已保存 2026-12-26 的部分更新；等待：台股單週、台股單月",
-  "updatedAt": "2026-12-27T04:06:42.584Z"
+  "status": "skipped",
+  "detail": "週日不執行擷取",
+  "updatedAt": "2026-12-27T11:06:33.872Z"
 }
