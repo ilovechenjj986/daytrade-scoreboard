@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-30",
-  "headlineTitle": "盤前 LINE 轉貼版 10/30",
-  "capturedAt": "2026-10-29T17:04:28.389Z",
+  "date": "2026-12-29",
+  "headlineTitle": "盤前 LINE 轉貼版 12/29",
+  "capturedAt": "2026-12-28T21:08:38.948Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
@@ -13,29 +13,29 @@
   },
   "stocks": [
     {
-      "code": "3691",
-      "name": "碩禾",
+      "code": "3664",
+      "name": "安瑞-KY",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "4741",
-      "name": "泓瀚",
+      "code": "5388",
+      "name": "中磊",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "6870",
-      "name": "騰雲",
+      "code": "7765",
+      "name": "中華資安",
       "events": [
         "進處置"
       ]
     },
     {
-      "code": "8099",
-      "name": "大世科",
+      "code": "7823",
+      "name": "奧義賽博-KY創",
       "events": [
         "進處置"
       ]
