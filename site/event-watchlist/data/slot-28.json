@@ -1,20 +1,27 @@
 {
-  "date": "2026-12-01",
-  "headlineTitle": "盤前 LINE 轉貼版 12/1",
-  "capturedAt": "2026-11-30T23:42:48.018Z",
+  "date": "2026-12-31",
+  "headlineTitle": "盤前 LINE 轉貼版 12/31",
+  "capturedAt": "2026-12-30T18:00:20.723Z",
   "sources": {
     "line": "https://chengwaye.com/",
     "events": "https://chengwaye.com/realtime-events"
   },
   "eventCounts": {
-    "進處置": 1,
+    "進處置": 2,
     "法說": 0,
     "除權息": 0
   },
   "stocks": [
     {
-      "code": "6225",
-      "name": "天瀚",
+      "code": "6541",
+      "name": "泰福-KY",
+      "events": [
+        "進處置"
+      ]
+    },
+    {
+      "code": "6733",
+      "name": "博晟生醫",
       "events": [
         "進處置"
       ]
